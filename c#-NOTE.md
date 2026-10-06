@@ -39,3 +39,19 @@ output
 *Bin 4 = 175 items (Running total: 1525)
 *Bin 5 = 250 items (Running total: 1775)
 *We have 1775 items in inventory.
+```
+
+ #  Nested foreach loop
+A foreach loop placed inside another foreach loop. Each time the outer loop moves one step, the inner loop runs completely from start to end.
+
+```csharp
+foreach (string location in locations)      // outer 
+{
+    Console.WriteLine(location);
+
+    foreach (int result in samples)         // inner 
+    {
+        Console.WriteLine(result);
+    }
+}
+```
